@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema Recomendador</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f1f1;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            width: 450px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+        button {
+            padding: 10px 15px;
+            background: #0078ff;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        select {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        ul { margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>🔍 Sistema Recomendador</h2>
+
+    <form method="POST">
+        <label>Selecciona un usuario:</label>
+        <select name="usuario">
+            {% for u in usuarios %}
+                <option value="{{u}}" {% if usuario_actual == u %}selected{% endif %}>
+                    {{u}}
+                </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Obtener recomendaciones</button>
+    </form>
+
+    {% if recomendaciones|length > 0 %}
+        <h3 style="margin-top:20px;">🎯 Recomendaciones:</h3>
+        <ul>
+        {% for r in recomendaciones %}
+            <li>{{r}}</li>
+        {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+
+</body>
+</html>

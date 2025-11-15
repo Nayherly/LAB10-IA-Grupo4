@@ -1,0 +1,8 @@
+# Ignorar entorno virtual
+.venv/
+
+# Ignorar cachés de Python
+__pycache__/
+
+# Ignorar variables privadas (como tu API KEY)
+.env

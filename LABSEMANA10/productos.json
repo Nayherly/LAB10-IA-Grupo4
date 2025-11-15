@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "nombre": "Laptop Lenovo i5",
+        "precio": 2500,
+        "stock": 10,
+        "categoria": "laptops",
+        "descripcion": "Lenovo i5 8GB RAM 256GB SSD"
+    },
+    {
+        "id": 2,
+        "nombre": "Mouse Gamer RGB",
+        "precio": 80,
+        "stock": 30,
+        "categoria": "accesorios",
+        "descripcion": "Mouse 6 botones, sensor 16000 DPI"
+    },
+    {
+        "id": 3,
+        "nombre": "Audífonos Sony WH-CH520",
+        "precio": 220,
+        "stock": 15,
+        "categoria": "audio",
+        "descripcion": "Inalámbricos, 30h batería"
+    },
+    {
+        "id": 4,
+        "nombre": "Teclado Mecánico RGB",
+        "precio": 150,
+        "stock": 12,
+        "categoria": "accesorios",
+        "descripcion": "Switches azules, USB-C"
+    }
+]
+
